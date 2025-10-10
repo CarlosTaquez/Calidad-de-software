@@ -46,7 +46,7 @@ jobs:
           npm -v
           npx eslint -v
           npx tsc -v
-          npx jest -v
+          npx jest --version || echo "Jest versión no disponible con -v"
 
       - name: 🧠 Type check (TS)
         run: npm run type-check || echo "⚠️ Falló type-check, continuando para analizar logs..."
