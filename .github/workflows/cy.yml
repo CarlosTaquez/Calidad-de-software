@@ -60,3 +60,8 @@ jobs:
           name: dist-node-${{ matrix.node-version }}
           path: dist
 
+      - name: 🧰 Setup Node.js ${{ matrix.node-version }}
+        uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node-version }}
+          cache: 'none'  # 🔴 Desactiva cache para limpiar dependencias
